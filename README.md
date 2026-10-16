@@ -1,14 +1,15 @@
 <div align="center">
 
 <a href="https://github.com/Mohamed2242">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Full-Stack+Engineer+%7C+AI+Integrator;Building+Agentic+Applications;.NET+%7C+TypeScript+%7C+Node.js+%7C+React" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full-Stack+Software+Engineer+%7C+AI+Integrator;Enterprise+ERP+Integrations+(Oracle+EBS);Building+Agentic+Applications;.NET+%7C+TypeScript+%7C+Python+%7C+Oracle" alt="Typing SVG" />
 </a>
 
 </div>
 
 ## 👨‍💻 About Me
-I'm a Software Full-stack Engineer specializing in building production-grade full-stack applications and integrating AI/LLM capabilities. I focus on complex state orchestration, reliable tool API design, and production observability. Currently diving deep into **Agentic Workflows, RAG architectures, and AI Evaluation pipelines.**
+I'm a Full-Stack Software Engineer specializing in building production-grade applications, enterprise ERP integrations, and AI/LLM capabilities. I focus on complex workflow orchestration, reliable API design, and production observability. I'm currently a **Mid-level Software Engineer at Elsewedy Electric**, connecting Oracle EBS to mobile and web apps for industrial manufacturing, while diving deep into **Agentic Workflows, RAG architectures, and AI Evaluation pipelines.**
 
+- 🏭 **Currently building:** QR-based material traceability that links a Flutter/FastAPI mobile app to Oracle EBS R12 across multiple manufacturing plants.
 - 💻 **Dev Workflow:** I leverage agentic coding tools (Cursor, Codex, Claude, and GLM) daily to accelerate delivery without compromising engineering standards.
 - 🚀 **Core Philosophy:** I focus on shipping production systems, not just demos—where observability, evals, and automated quality gates are non-negotiable.
 - 🌱 **Currently learning:** Advanced Prompt Engineering & Trace-based Evals (LangSmith/OpenTelemetry)
@@ -25,6 +26,12 @@ I'm a Software Full-stack Engineer specializing in building production-grade ful
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+![Oracle PL/SQL](https://img.shields.io/badge/Oracle_PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Oracle EBS](https://img.shields.io/badge/Oracle_EBS_R12-C74634?style=for-the-badge&logo=oracle&logoColor=white)
+![BI Publisher](https://img.shields.io/badge/BI_Publisher-C74634?style=for-the-badge&logo=oracle&logoColor=white)
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -45,6 +52,9 @@ I'm a Software Full-stack Engineer specializing in building production-grade ful
 
 </div>
 
+**🏭 Elsewedy Electric — Enterprise ERP & Manufacturing Systems (Oracle EBS R12, PL/SQL, APEX, FastAPI)**
+*Engineered a QR-based traceability platform connecting a Flutter/FastAPI mobile app to Oracle EBS through event-driven Alerts and PL/SQL APIs, automating receiving, lot tracking, inventory delivery, and finished-goods shipping across multiple plants. Also built Oracle APEX apps (a CEO-facing KPI dashboard and a parallel NCR approval workflow), ERP data-integrity validations, and BI Publisher reporting.*
+
 **💳 Paysupp — FinTech Invoice Financing (.NET Core, React, Azure DevOps)**
 *Architected and shipped production-grade microservices, implementing automated quality gates, SonarQube analysis, and RabbitMQ orchestration within strict OWASP security compliance.*
 
@@ -64,7 +74,7 @@ I'm a Software Full-stack Engineer specializing in building production-grade ful
   <a href="mailto:mo.elghorory2@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/mohamed-ahmed-elghorory-6aa4391b1/">
+  <a href="https://www.linkedin.com/in/mohamed-ahmed-elghorory-012827421/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </div>
