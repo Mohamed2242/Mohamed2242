@@ -63,8 +63,8 @@ I'm a Software Engineer who builds **production AI agents** and the **agentic pi
 **🏭 Elsewedy Electric — Enterprise ERP & Manufacturing Systems (Oracle EBS R12, PL/SQL, APEX, FastAPI, React)**
 *Engineered a QR-based traceability platform connecting a Flutter/FastAPI mobile app to Oracle EBS through event-driven Alerts and PL/SQL APIs, automating receiving, lot tracking, inventory delivery, and finished-goods shipping across multiple plants. Rebuilt the Traceability Portal from Oracle APEX into React + FastAPI (live in production), and built Oracle APEX apps (a CEO-facing KPI dashboard and a parallel NCR approval workflow), ERP data-integrity validations, and BI Publisher reporting.*
 
-**🤖 Supplliex — AI-Powered Arabic/English Marketplace (Python, FastAPI, Claude, MCP, .NET 8, Go)**
-*Designed and built a production AI shopping assistant end to end: a Claude tool-calling agent over a custom TypeScript MCP server for catalog search, with SSE streaming, PostgreSQL conversation memory, ElevenLabs voice, guardrails, and Langfuse tracing, covered by 300+ tests. Set up the team's agentic engineering pipeline and shipped 55+ backend features in .NET 8 and Go through it, keeping ~2,400 tests green.*
+**🤖 Supplliex (Rhyion Systems, Co-founder & Full-Stack Engineer) — AI-Powered Arabic/English Marketplace (Python, FastAPI, Claude, MCP, .NET 8, Go, React/Next.js)**
+*Designed and built a production AI shopping assistant end to end: a Claude tool-calling agent over a custom TypeScript MCP server for catalog search, with SSE streaming, PostgreSQL conversation memory, ElevenLabs voice, guardrails, and Langfuse tracing, covered by 300+ tests. Set up the team's agentic engineering pipeline and shipped 55+ backend features in .NET 8 and Go through it, keeping ~2,400 tests green, and contributed across the entire React/Next.js web frontend and the platform's mobile app.*
 
 **💳 Paysupp — FinTech Invoice Financing (.NET Core, React, Azure DevOps)**
 *Architected and shipped production-grade microservices, implementing automated quality gates, SonarQube analysis, and RabbitMQ orchestration within strict OWASP security compliance.*
